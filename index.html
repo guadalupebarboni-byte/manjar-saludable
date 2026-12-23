@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manjar Saludable: alimentos seleccionados para disfrutar y cuidar tu alimentación.">
+  <title>Manjar Saludable | Tienda</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <a href="index.html" class="marca">manjar <span>SALUDABLE</span></a>
+    <button id="ver-carrito" type="button">
+      Mi pedido <span id="cantidad-carrito">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="bienvenida">
+      <p class="subtitulo">TIENDA ONLINE</p>
+      <h1>Elegí tus favoritos, disfrutá cada momento.</h1>
+      <p>Alimentos seleccionados para acompañar tu día.</p>
+    </section>
+
+    <section class="catalogo">
+      <h2>Explorá nuestros productos</h2>
+      <nav id="categorias" aria-label="Categorías de productos"></nav>
+      <div id="productos" class="productos">
+        <p>Próximamente vas a encontrar acá nuestros productos.</p>
+      </div>
+    </section>
+
+    <section id="pedido" class="pedido">
+      <h2>Mi pedido</h2>
+      <div id="detalle-pedido">
+        <p>Tu pedido está vacío por ahora.</p>
+      </div>
+      <button id="enviar-whatsapp" type="button">
+        Enviar pedido por WhatsApp
+      </button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Manjar Saludable · Colonia Tirolesa</p>
+    <p>Elegir, disfrutar y compartir.</p>
+  </footer>
+
+  <script src="categorias.js"></script>
+  <script src="productos.js"></script>
+  <script src="js/tienda.js"></script>
+</body>
+</html>
